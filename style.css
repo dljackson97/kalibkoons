@@ -1299,11 +1299,7 @@ p { color: var(--text-muted); line-height: 1.8; }
   .listings-header { flex-direction: column; align-items: flex-start; gap: 20px; }
 }
 
-@media (max-width: 768px) {
-  .container { padding: 0 24px; }
-  .section { padding: 64px 0; }
-
-  .nav__inner { padding: 0 24px; }
+@media (max-width: 900px) {
   .nav__links { display: none; }
   .nav__links.open {
     display: flex;
@@ -1320,7 +1316,13 @@ p { color: var(--text-muted); line-height: 1.8; }
   }
   .nav__toggle { display: flex; }
   .btn--nav { display: none; }
+}
 
+@media (max-width: 768px) {
+  .container { padding: 0 24px; }
+  .section { padding: 64px 0; }
+
+  .nav__inner { padding: 0 24px; }
   .hero { grid-template-columns: 1fr; min-height: 0; }
   .hero__left { justify-content: flex-start; padding: 60px 24px; }
   .hero__right { height: 60vw; min-height: 320px; }
